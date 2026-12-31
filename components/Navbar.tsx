@@ -62,6 +62,7 @@ const NAV_ITEMS = [
   {
     name: "Tools",
     href: "#expertise",
+    desktopOnly: true,
     icon: (
       <svg
         viewBox="0 0 24 24"
@@ -81,6 +82,7 @@ const NAV_ITEMS = [
   {
     name: "More",
     href: "#more",
+    desktopOnly: true,
     icon: (
       <svg
         viewBox="0 0 24 24"
@@ -159,7 +161,10 @@ export default function Navbar() {
               href={item.href}
               aria-label={item.name}
               title={item.name}
-              className="group flex items-center gap-2 rounded-full p-2.5 sm:px-3.5 text-[#171717] transition-colors duration-200 hover:bg-[#E5DED0] hover:text-[#171717]"
+              className={cn(
+                "group items-center gap-2 rounded-full p-2.5 sm:px-3.5 text-[#171717] transition-colors duration-200 hover:bg-[#E5DED0] hover:text-[#171717]",
+                item.desktopOnly ? "hidden md:flex" : "flex"
+              )}
             >
               <span className="transition-colors duration-200 group-hover:text-[#A58B61]">
                 {item.icon}

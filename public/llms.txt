@@ -1,0 +1,26 @@
+# Pasang Gole (Pasang Tamang)
+
+> Official portfolio of Pasang Gole — also known as Pasang Tamang (Gole is a Tamang clan surname in Nepal). Full Stack Developer and UI/UX Designer based in Nepal.
+
+## Identity
+- **Primary Name:** Pasang Gole
+- **Also Known As:** Pasang Tamang, Pasang Gole Tamang, PASA
+- **Role:** Full Stack Developer & UI/UX Designer
+- **Location:** Nepal (Working Worldwide)
+- **Website:** https://pasanggole.com.np
+
+## Core Skills & Stack
+- **Frontend & Design:** React, JavaScript (ES6+), Tailwind CSS, Bootstrap, HTML5, CSS3, Figma, UI/UX Systems, Mobile-First Design
+- **Backend & Data:** Python, Django, Django REST Framework, PostgreSQL, REST API Architecture, JWT Authentication
+- **Workflow & Delivery:** Git, GitHub, Vercel, Performance Optimization, DevOps & Quality Assurance
+
+## Featured Projects
+- **PASA FullTech Ecommerce:** Full-stack ecommerce platform built with React, Python, Django REST Framework, PostgreSQL, and JWT authentication. (https://pasa-full-tech-ecommerce.vercel.app/)
+- **PASA Fitness Tracker:** Full-stack health & fitness tracking app built with React, Django REST Framework, PostgreSQL, and Chart.js. (https://pasa-fitness.vercel.app)
+- **Benjamin Shrestha Portfolio:** Custom responsive client portfolio built with React, JavaScript, and Bootstrap. (https://benjaminshrestha.com.np)
+- **Pasang Personal Website:** Editorial personal portfolio built with React, Tailwind CSS, and Framer Motion. (https://pasanggole.com.np)
+
+## Official Profiles
+- GitHub: https://github.com/pasangt6721-cpu
+- LinkedIn: https://www.linkedin.com/in/pasang-tamang-758869333/
+- Instagram: https://www.instagram.com/pasangt672/
