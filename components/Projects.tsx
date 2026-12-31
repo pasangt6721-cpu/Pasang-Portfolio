@@ -245,19 +245,20 @@ export default function Projects() {
                     sizes="(max-width: 1024px) 100vw, 60vw"
                     className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                   />
-
-                  <span className="absolute top-3.5 left-3.5 z-10 rounded-full border border-[#171717]/10 bg-[#F3EFE6]/92 px-3.5 py-1 text-[11px] font-medium tracking-wide text-[#171717] backdrop-blur-sm">
-                    {project.badge}
-                  </span>
                 </a>
               </div>
 
               {/* Right Side: Editorial Project Details */}
               <div className="lg:col-span-5 flex flex-col justify-between px-6 pb-7 pt-2 sm:px-8 sm:pb-8 lg:py-9 lg:pr-9 lg:pl-4">
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#8C734B] mb-2.5">
-                    Project {currentNum}
-                  </p>
+                  <div className="flex items-center justify-between gap-3 mb-3">
+                    <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#8C734B]">
+                      Project {currentNum}
+                    </p>
+                    <span className="rounded-full border border-[#171717]/10 bg-[#F3EFE6] px-3 py-1 text-[11px] font-medium tracking-wide text-[#171717]">
+                      {project.badge}
+                    </span>
+                  </div>
 
                   <h3 className="font-display text-2xl sm:text-3xl font-bold leading-tight tracking-[-0.025em] text-[#171717]">
                     <a
