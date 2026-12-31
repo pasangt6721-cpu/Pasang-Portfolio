@@ -1,8 +1,10 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
+import WhatIDeliver from "@/components/WhatIDeliver";
 import Projects from "@/components/Projects";
-import Capabilities from "@/components/Capabilities";
+import TechnicalExpertise from "@/components/TechnicalExpertise";
+import MoreSection from "@/components/MoreSection";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -13,8 +15,10 @@ export default function Home() {
       <main>
         <Hero />
         <About />
+        <WhatIDeliver />
         <Projects />
-        <Capabilities />
+        <TechnicalExpertise />
+        <MoreSection />
         <Contact />
       </main>
       <Footer />

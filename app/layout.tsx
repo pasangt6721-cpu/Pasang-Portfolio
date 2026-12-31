@@ -64,8 +64,8 @@ export const metadata: Metadata = {
     google: "rSrZooNu1m1tCZdl3Nu6NgQsi2dem3PIP91qnA6x3Bg",
   },
   icons: {
-    icon: "/pasa-logo.png",
-    apple: "/pasa-logo.png",
+    icon: "/favicon.png",
+    apple: "/favicon.png",
   },
 };
 

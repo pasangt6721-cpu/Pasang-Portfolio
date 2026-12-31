@@ -60,6 +60,43 @@ const NAV_ITEMS = [
     ),
   },
   {
+    name: "Tools",
+    href: "#expertise",
+    icon: (
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.9"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="w-[22px] h-[22px]"
+      >
+        <polygon points="12 2 2 7 12 12 22 7 12 2" />
+        <polyline points="2 17 12 22 22 17" />
+        <polyline points="2 12 12 17 22 12" />
+      </svg>
+    ),
+  },
+  {
+    name: "More",
+    href: "#more",
+    icon: (
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.9"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="w-[22px] h-[22px]"
+      >
+        <circle cx="12" cy="12" r="9" />
+        <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+      </svg>
+    ),
+  },
+  {
     name: "Contact",
     href: "#contact",
     icon: (
@@ -92,7 +129,7 @@ export default function Navbar() {
       <nav
         aria-label="Primary navigation"
         className={cn(
-          "pointer-events-auto mx-auto flex w-full max-w-md md:max-w-2xl lg:max-w-3xl items-center justify-between rounded-full border px-5 sm:px-6 py-2.5 transition-all duration-300",
+          "pointer-events-auto mx-auto flex w-full max-w-md md:max-w-3xl lg:max-w-4xl items-center justify-between rounded-full border px-5 sm:px-7 py-2.5 transition-all duration-300",
           scrolled
             ? "bg-[#F3EFE6]/95 backdrop-blur-md border-[#171717]/20 shadow-[0_6px_24px_rgba(23,23,23,0.08)]"
             : "bg-[#F3EFE6]/90 backdrop-blur-sm border-[#171717]/15 shadow-[0_2px_12px_rgba(23,23,23,0.04)]"
