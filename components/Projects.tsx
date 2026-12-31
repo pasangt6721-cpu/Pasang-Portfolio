@@ -1,133 +1,164 @@
 "use client";
 
-import { motion } from "framer-motion";
 import Image from "next/image";
-import GlareHover from "./GlareHover";
+import { motion } from "framer-motion";
 
-// TEMPLATE: You can easily update these objects later once your projects are ready!
 type Project = {
+  number: string;
   title: string;
-  tech: string;
-  desc: string;
-  img: string;
+  category: string;
+  description: string;
+  tech: string[];
+  image: string;
   link: string;
-  codeLink?: string;
 };
 
 const PROJECTS: Project[] = [
   {
-    title: "Pasang Portfolio",
-    tech: "Next.js • React • Tailwind CSS • Framer Motion • JavaScript",
-    desc: "A modern and visually stunning personal portfolio website. Showcases projects, skills, and experience with smooth scroll animations, interactive UI components, and responsive design. Built with cutting-edge web technologies for an immersive user experience.",
-    img: "/pasa-portfolio.png",
-    link: "#"
+    number: "01",
+    title: "PASA FullTech Ecommerce",
+    category: "Full-Stack Platform",
+    description:
+      "An end-to-end ecommerce application featuring JWT authentication, category and brand filtering, cart management, and a PostgreSQL-backed Django REST API.",
+    tech: ["React", "Django REST", "PostgreSQL", "JWT"],
+    image: "/pasa-fulltech.png",
+    link: "https://pasa-full-tech-ecommerce.vercel.app/",
   },
   {
-    title: "Benjamin Portfolio",
-    tech: "React JS • Bootstrap • HTML • CSS • JavaScript",
-    desc: "This project is a modern portfolio website for my friend.Showcasing his passion for vidoe editing and for his skills to get known to all.",
-    img: "/benjaminshrestha-portfolio.png",
+    number: "02",
+    title: "PASA Fitness Tracker",
+    category: "Health & Analytics App",
+    description:
+      "A personal health tracker for monitoring daily calories, workouts, BMI, hydration, and weight trends with visual progress charts and secure user accounts.",
+    tech: ["React", "Django REST", "PostgreSQL", "Chart.js"],
+    image: "/pasa-fitness.png",
+    link: "https://pasa-fitness.vercel.app",
+  },
+  {
+    number: "03",
+    title: "Benjamin Shrestha Portfolio",
+    category: "Client Portfolio",
+    description:
+      "A tailored portfolio website designed and built for a video editor to showcase reels, creative work, and client services with a responsive layout.",
+    tech: ["React", "Bootstrap", "JavaScript", "CSS"],
+    image: "/benjaminshrestha-portfolio.png",
     link: "https://benjaminshrestha.com.np",
   },
   {
-    title: "PASA Fitness Tracker",
-    tech: "React • Django REST Framework • PostgreSQL • Bootstrap • Chart.js",
-    desc: "A full-stack fitness tracking application that helps users monitor daily calorie intake, workouts, BMI, water consumption, and weight progress. Features secure authentication, food and activity management, progress charts, and personalized health analytics through a responsive React frontend and Django REST API backend.",
-    img: "/pasa-fitness.png",
-    link: "https://pasa-fitness.vercel.app"
-  },
-  {
-    title: "PASA FullTech Ecommerce",
-    tech: "React • Django REST Framework • PostgreSQL • Bootstrap • JWT Authentication",
-    desc: "A full-stack ecommerce platform built with React and Django REST Framework, featuring secure JWT authentication, product browsing, category and brand management, shopping cart, user accounts, and a responsive modern interface. Designed with a scalable backend API and PostgreSQL database to deliver a fast, reliable online shopping experience.",
-    img: "/pasa-fulltech.png",
-    link: "https://pasa-full-tech-ecommerce.vercel.app/"
+    number: "04",
+    title: "Pasang Personal Website",
+    category: "Design & Engineering",
+    description:
+      "My personal web presence exploring editorial typography, calm color systems, and fast static/SSR performance built with Next.js and Tailwind CSS.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    image: "/pasa-portfolio.png",
+    link: "https://github.com/pasangt6721-cpu/Pasang-Portfolio",
   },
 ];
 
 export default function Projects() {
   return (
-    <section id="work" className="relative py-12 px-6 sm:px-12 z-20">
-      {/* Ambient transition gradient */}
-      <div className="absolute top-0 left-0 right-0 h-32 bg-gradient-to-b from-teal-500/5 to-transparent pointer-events-none" />
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-[1px] bg-gradient-to-r from-transparent via-teal-400/20 to-transparent" />
-      <div className="max-w-7xl mx-auto">
+    <section
+      id="work"
+      className="py-20 md:py-28 bg-[#E5DED0]/65 border-y border-[#171717]/10 scroll-mt-24"
+    >
+      <div className="max-w-6xl mx-auto px-6 md:px-10">
+        {/* Section Header */}
         <motion.div
-          initial={{ opacity: 0, y: 50 }}
+          initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1 }}
-          viewport={{ once: true, margin: "-100px" }}
-          className="flex flex-col items-center text-center max-w-3xl mx-auto mb-20"
+          viewport={{ once: true, margin: "-80px" }}
+          transition={{ duration: 0.55 }}
+          className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14"
         >
-          <p className="text-[11px] font-medium tracking-[0.3em] text-teal-400 mb-4 uppercase">
-            WORK
-          </p>
-          <h2 className="font-black uppercase text-5xl md:text-6xl lg:text-[5rem] text-white tracking-tight mb-6 leading-[1.1]">
-            Featured Works
-          </h2>
-          <p className="text-white/60 text-lg md:text-[22px] leading-[1.8] font-light">
-            A curated selection of digital experiences I've built.
+          <div>
+            <p className="text-xs font-medium uppercase tracking-[0.22em] text-[#A58B61] mb-3">
+              02 / Selected Work
+            </p>
+            <h2 className="font-serif text-3xl sm:text-4xl font-normal text-[#171717]">
+              Recent Projects
+            </h2>
+          </div>
+          <p className="max-w-md text-sm sm:text-base leading-relaxed text-[#524E47]">
+            A focused selection of client work and full-stack applications built
+            with attention to usability and clean architecture.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 gap-y-24">
+        {/* Projects Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
           {PROJECTS.map((project, idx) => (
-            <motion.div
-              key={idx}
-              initial={{ opacity: 0, y: 50 }}
+            <motion.article
+              key={project.number}
+              initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: idx * 0.1 }}
-              viewport={{ once: true, margin: "-50px" }}
-              className="group cursor-pointer flex flex-col gap-8"
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ duration: 0.55, delay: idx * 0.06 }}
+              className="group flex flex-col bg-[#F3EFE6] border border-[#171717]/10 transition-colors duration-300 hover:border-[#A58B61]/70"
             >
-              {/* Image Container with matching layout */}
-              <div className="relative overflow-hidden rounded-sm aspect-video bg-white/5 backdrop-blur-sm border border-white/10 transition-all duration-700 flex items-center justify-center p-2">
-                <GlareHover glareColor="#2dd4bf" transitionDuration={700}>
-                  <Image
-                    src={project.img}
-                    alt={project.title}
-                    fill
-                    className="object-contain opacity-90 group-hover:opacity-100 transition-all duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] group-hover:scale-105"
-                  />
-                  
-                  {/* Overlay Hover Details */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 transition-opacity duration-700 group-hover:opacity-100 flex items-end p-8">
-                    <div className="flex gap-3 w-full">
-                      <a href={project.link} className="flex-1 bg-white/10 backdrop-blur-md px-4 py-3 rounded-sm text-sm font-medium border border-white/10 text-white text-center transform translate-y-4 group-hover:translate-y-0 transition-all duration-500 delay-100 hover:bg-white/20" target="_blank" rel="noopener noreferrer">
-                        View Project &rarr;
-                      </a>
-                      {project.codeLink && (
-                        <a href={project.codeLink} className="flex-1 bg-white/10 backdrop-blur-md px-4 py-3 rounded-sm text-sm font-medium border border-white/10 text-white text-center transform translate-y-4 group-hover:translate-y-0 transition-all duration-500 delay-150 hover:bg-white/20" target="_blank" rel="noopener noreferrer">
-                          View Code &rarr;
-                        </a>
-                      )}
-                    </div>
-                  </div>
-                </GlareHover>
-              </div>
+              {/* Preview Image */}
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="relative aspect-[16/10] w-full overflow-hidden bg-[#E5DED0] border-b border-[#171717]/8 block"
+              >
+                <Image
+                  src={project.image}
+                  alt={project.title}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+                />
+              </a>
 
-              {/* Text Meta Container matching the typography of About US */}
-              <div className="flex flex-col gap-4 relative px-2">
-                <h4 className="font-black uppercase text-2xl md:text-3xl text-white group-hover:text-teal-300 transition-colors tracking-wide">
-                  {project.title}
-                </h4>
-                
-                <div className="flex flex-wrap gap-2">
-                  {project.tech.split(" • ").map((tag, i) => (
-                    <span 
-                      key={i} 
-                      className="text-[10px] md:text-[11px] font-mono tracking-widest text-teal-400 uppercase border border-teal-400/30 bg-teal-400/10 px-3 py-1.5 rounded-full"
+              {/* Card Content */}
+              <div className="flex flex-1 flex-col justify-between p-6 sm:p-7">
+                <div>
+                  <div className="flex items-center justify-between text-[11px] uppercase tracking-[0.18em] text-[#A58B61] mb-3">
+                    <span>{project.number}</span>
+                    <span>{project.category}</span>
+                  </div>
+
+                  <h3 className="font-serif text-2xl font-normal text-[#171717] group-hover:text-[#A58B61] transition-colors duration-200">
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
                     >
-                      {tag}
-                    </span>
-                  ))}
+                      {project.title}
+                    </a>
+                  </h3>
+
+                  <p className="mt-3 text-sm leading-relaxed text-[#524E47]">
+                    {project.description}
+                  </p>
                 </div>
-                
-                <p className="text-white/60 text-base md:text-lg leading-[1.8] font-light max-w-lg mt-2">
-                  {project.desc}
-                </p>
+
+                <div className="mt-6 pt-5 border-t border-[#171717]/8 flex flex-wrap items-center justify-between gap-4">
+                  <div className="flex flex-wrap gap-2">
+                    {project.tech.map((item) => (
+                      <span
+                        key={item}
+                        className="text-[11px] px-2.5 py-1 bg-[#E5DED0] text-[#524E47] tracking-wide"
+                      >
+                        {item}
+                      </span>
+                    ))}
+                  </div>
+
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-xs font-medium uppercase tracking-[0.14em] text-[#171717] hover:text-[#A58B61] transition-colors inline-flex items-center gap-1.5"
+                  >
+                    Visit
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
               </div>
-            </motion.div>
+            </motion.article>
           ))}
         </div>
       </div>

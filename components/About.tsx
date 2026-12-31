@@ -1,60 +1,77 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Image from "next/image";
-import GlareHover from "./GlareHover";
+
+const HIGHLIGHTS = [
+  { label: "Location", value: "Nepal (GMT+5:45)" },
+  { label: "Discipline", value: "UI/UX & Full-Stack Web" },
+  { label: "Status", value: "Open to freelance & roles" },
+];
 
 export default function About() {
   return (
-    <section id="about" className="relative w-full py-24 md:py-32 z-20">
-      {/* Ambient transition gradient */}
-      <div className="absolute top-0 left-0 right-0 h-32 bg-gradient-to-b from-teal-500/5 to-transparent pointer-events-none" />
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-[1px] bg-gradient-to-r from-transparent via-teal-400/20 to-transparent" />
-      <div className="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center gap-12 md:gap-24">
-        
-        {/* Left Side: Image Container */}
-        <motion.div 
-          initial={{ opacity: 0, x: -50 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
-          className="w-full md:w-1/2 aspect-square md:aspect-[4/5] bg-white/5 backdrop-blur-sm rounded-sm overflow-hidden relative group flex items-center justify-center border border-teal-400/20"
-        >
-          {/* Placeholder for future portrait image */}
-          <GlareHover glareColor="#2dd4bf" transitionDuration={700}>
-            <Image
-              src="/PASA.png"
-              alt="Pasang Gole (Pasang Tamang) - Creative Web Developer and UI Designer"
-              fill
-              className="object-cover opacity-90 group-hover:opacity-100 transition-all duration-700 ease-in-out group-hover:scale-105"
-            /> 
-          </GlareHover>
-         
-          {/* <span className="text-zinc-600 font-mono text-sm tracking-widest uppercase">
-            [ Portrait Placeholder ]
-          </span> */}
-        </motion.div>
+    <section
+      id="about"
+      className="py-20 md:py-28 border-t border-[#171717]/10 scroll-mt-24"
+    >
+      <div className="max-w-6xl mx-auto px-6 md:px-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+          {/* Left Header */}
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-80px" }}
+            transition={{ duration: 0.55 }}
+            className="lg:col-span-4"
+          >
+            <p className="text-xs font-medium uppercase tracking-[0.22em] text-[#A58B61] mb-3">
+              01 / About
+            </p>
+            <h2 className="font-serif text-3xl sm:text-4xl font-normal leading-tight text-[#171717]">
+              Quiet design, solid engineering.
+            </h2>
+          </motion.div>
 
-        {/* Right Side: Text Content */}
-        <motion.div 
-          initial={{ opacity: 0, x: 50 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-          className="w-full md:w-1/2 flex flex-col justify-center"
-        >
-          <p className="text-[11px] font-medium tracking-[0.3em] text-teal-400 mb-4 uppercase">
-            WHO I AM
-          </p>
-          <h2 className="font-black uppercase text-4xl md:text-4xl lg:text-5xl xl:text-[3.2rem] text-white tracking-tight mb-8 md:mb-10 leading-[1.1]">
-            I'm Pasang Gole
-          </h2>
-          
-          <p className="text-white/60 text-lg md:text-[22px] leading-[1.8] font-light max-w-xl">
-            I’m a beginner developer with a strong passion for building engaging and efficient digital experiences. I enjoy learning new technologies, improving my coding skills, and turning ideas into functional applications. From creating clean user interfaces to exploring backend development, I focus on writing scalable, creative, and well-structured solutions while continuously growing as a developer.
-          </p>
-        </motion.div>
-        
+          {/* Right Bio & Details */}
+          <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-80px" }}
+            transition={{ duration: 0.55, delay: 0.08 }}
+            className="lg:col-span-8 space-y-6"
+          >
+            <p className="text-base sm:text-lg leading-[1.8] text-[#171717]/85">
+              I&apos;m Pasang Gole, a developer from Nepal focused on creating
+              digital products that feel effortless to use. I care about
+              structure, readable typography, and writing maintainable code that
+              scales cleanly from idea to production.
+            </p>
+
+            <p className="text-base leading-[1.8] text-[#524E47]">
+              Whether designing a focused portfolio or architecting a full-stack
+              application with React, Next.js, and Django REST Framework, I aim
+              for work that strips away visual noise and lets the product speak
+              for itself.
+            </p>
+
+            {/* Key Facts */}
+            <div className="pt-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
+              {HIGHLIGHTS.map((item) => (
+                <div
+                  key={item.label}
+                  className="bg-[#E5DED0] border border-[#171717]/8 px-5 py-4"
+                >
+                  <p className="text-[11px] uppercase tracking-[0.18em] text-[#A58B61] mb-1.5">
+                    {item.label}
+                  </p>
+                  <p className="text-sm font-medium text-[#171717]">
+                    {item.value}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </motion.div>
+        </div>
       </div>
     </section>
   );

@@ -1,242 +1,35 @@
 @import "tailwindcss";
 
-@theme {
-  --color-background: #0D0D0D;
-  --color-foreground: #ffffff;
-  --color-muted: #888888;
-  --color-secondary: #0f766e;
-  --color-white: #ffffff;
-  --color-black: #000000;
-  --primary-color: #2dd4bf;
-  --font-sans: 'Inter', sans-serif;
+@theme inline {
+  --color-cream: #F3EFE6;
+  --color-beige: #E5DED0;
+  --color-charcoal: #171717;
+  --color-ink-muted: #524E47;
+  --color-gold: #A58B61;
+  --color-gold-dark: #8C734B;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-display), ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer base {
-  html, body {
-    background-color: var(--color-background);
-    color: var(--color-foreground);
-    overscroll-behavior: none;
+  html {
+    scroll-behavior: smooth;
+    background-color: #F3EFE6;
+    color: #171717;
   }
+
+  body {
+    background-color: #F3EFE6;
+    color: #171717;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
   ::selection {
-    background-color: rgba(255,255,255,0.2);
-    color: white;
+    background-color: #171717;
+    color: #F3EFE6;
   }
-}
-
-@layer utilities {
-  .bg-noise {
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-    background-repeat: repeat;
-  }
-}
-
-@keyframes scroll {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(calc(-100% / 4)); }
-}
-
-/* Lenis Recommended CSS for smooth scrolling */
-html.lenis, html.lenis body {
-  height: auto;
-}
-.lenis.lenis-smooth {
-  scroll-behavior: auto !important;
-}
-.lenis.lenis-smooth [data-lenis-prevent] {
-  overscroll-behavior: contain;
-}
-.lenis.lenis-stopped {
-  overflow: hidden;
-}
-.lenis.lenis-smooth iframe {
-  pointer-events: none;
-}
-/* Contact Section */
-.contact-section {
-  padding: 1.5rem 1.5rem;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.contact-background-text {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  font-size: clamp(100px, 15vw, 400px);
-  font-family: var(--font-sans);
-  font-weight: 900;
-  color: rgba(255, 255, 255, 0.02);
-  white-space: nowrap;
-  padding: 0 1rem;
-  pointer-events: none;
-  z-index: 0;
-  letter-spacing: -0.025em;
-  mix-blend-mode: screen;
-}
-
-.contact-content {
-  position: relative;
-  z-index: 10;
-  max-width: 48rem;
-  margin: 0 auto;
-}
-
-.contact-title {
-  font-family: var(--font-sans);
-  font-weight: 900;
-  text-transform: uppercase;
-  color: var(--color-white);
-  font-size: 2rem;
-  letter-spacing: -0.025em;
-  margin-bottom: 2rem;
-  line-height: 1.25;
-}
-
-@media (min-width: 768px) {
-  .contact-title {
-    font-size: 3.5rem;
-  }
-}
-
-.contact-cta-button {
-  display: inline-flex;
-  gap: 0.75rem;
-  align-items: center;
-  background-color: var(--primary-color);
-  color: var(--color-black);
-  font-weight: 700;
-  font-size: 1.125rem;
-  padding: 1.25rem 2.5rem;
-  border-radius: 9999px;
-  border: 1px solid rgba(0, 86, 143, 0.1);
-  cursor: pointer;
-  transition: all 0.3s ease;
-  text-decoration: none;
-  margin-bottom: 4rem;
-}
-
-.contact-cta-button:hover {
-  background-color: var(--color-white);
-  color: var(--color-black);
-}
-
-.contact-cta-button .arrow {
-  width: 1.5rem;
-  height: 1.5rem;
-}
-
-/* Contact Form */
-.contact-form-container {
-  position: relative;
-  z-index: 10;
-  max-width: 32rem;
-  margin: 0 auto;
-  width: 100%;
-}
-
-.contact-form-title {
-  font-family: var(--font-sans);
-  font-weight: 900;
-  text-transform: uppercase;
-  font-size: 1.875rem;
-  letter-spacing: -0.025em;
-}
-
-.contact-form {
-  background: rgba(255, 255, 255, 0.05) !important;
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-  border: 1px solid rgba(45, 212, 191, 0.2) !important;
-  border-radius: 1.5rem !important;
-  padding: 2rem;
-}
-
-.form-group {
-  display: flex;
-  flex-direction: column;
-}
-
-.form-input,
-.form-textarea,
-.form-dropdown {
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 1rem;
-  padding: 1rem 1.5rem;
-  color: var(--color-white);
-  font-family: var(--font-sans);
-  font-size: 1rem;
-  transition: all 0.3s ease;
-}
-
-.form-input::placeholder,
-.form-textarea::placeholder {
-  color: rgba(255, 255, 255, 0.6);
-}
-
-.form-input:focus,
-.form-textarea:focus {
-  outline: none;
-  border-color: rgba(45, 212, 191, 0.5);
-  background: rgba(255, 255, 255, 0.12);
-}
-
-.form-textarea {
-  resize: none;
-  min-height: 150px;
-}
-
-.form-dropdown option {
-  background: var(--color-background);
-  color: var(--color-white);
-}
-
-.contact-form-submit {
-  width: 100%;
-  background-color: var(--primary-color);
-  color: var(--color-black);
-  font-weight: 700;
-  padding: 1rem;
-  border-radius: 9999px;
-  border: 1px solid rgba(45, 212, 191, 0.2);
-  cursor: pointer;
-  transition: all 0.3s ease;
-  font-size: 1rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-}
-
-.contact-form-submit:hover {
-  background-color: var(--color-white);
-  color: var(--color-black);
-}
-
-.contact-form-submit .arrow {
-  width: 1.25rem;
-  height: 1.25rem;
-}
-
-.contact-form-footer {
-  color: var(--color-muted);
-  font-size: 0.875rem;
-  margin-top: 2rem;
-}
-
-.contact-form-footer a {
-  color: var(--color-white);
-  text-decoration: none;
-}
-
-.contact-form-footer a:hover {
-  text-decoration: underline;
 }
