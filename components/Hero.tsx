@@ -39,15 +39,15 @@ function MobileHero() {
       className="relative w-full overflow-hidden bg-[#F2EEE5] border-b border-[#171717]/15 lg:hidden"
     >
       <div className="relative mx-auto w-full max-w-md h-[100svh] min-h-[660px] max-h-[860px]">
-        {/* Mobile-Only Portrait Background (previous shorter-crop image) */}
-        <div className="pointer-events-none select-none absolute inset-0 z-0 overflow-hidden">
+        {/* Mobile-Only Portrait Background — cache-busted shorter crop, sits cleanly below navbar */}
+        <div className="pointer-events-none select-none absolute inset-x-0 top-[76px] bottom-0 z-0 overflow-hidden">
           <Image
-            src="/hero-bg.jpg"
+            src="/hero-mobile-bg.jpg"
             alt="Pasang Gole — Full Stack Developer"
             fill
             priority
             sizes="100vw"
-            className="object-cover object-[80%_100%] scale-[1.08] origin-bottom"
+            className="object-cover object-[76%_bottom]"
           />
         </div>
 
@@ -62,7 +62,7 @@ function MobileHero() {
                 transition={{ duration: 0.4, ease: "easeOut" }}
                 className="mb-2"
               >
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#A58B61]">
+                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#8C734B]">
                   Full Stack Developer
                 </p>
                 <p className="mt-1 font-display text-xl font-medium tracking-[-0.015em] text-[#171717]">
