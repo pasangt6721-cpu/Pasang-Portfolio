@@ -39,15 +39,15 @@ function MobileHero() {
       className="relative w-full overflow-hidden bg-[#F2EEE5] border-b border-[#171717]/15 lg:hidden"
     >
       <div className="relative mx-auto w-full max-w-md h-[100svh] min-h-[660px] max-h-[860px]">
-        {/* Mobile-Only Portrait Background — cache-busted shorter crop, sits cleanly below navbar */}
-        <div className="pointer-events-none select-none absolute inset-x-0 top-[76px] bottom-0 z-0 overflow-hidden">
+        {/* Mobile-Only Portrait Background — scaled up cleanly from bottom-right to fill upper gap */}
+        <div className="pointer-events-none select-none absolute inset-0 z-0 overflow-hidden">
           <Image
             src="/hero-mobile-bg.jpg"
             alt="Pasang Gole — Full Stack Developer"
             fill
             priority
             sizes="100vw"
-            className="object-cover object-[76%_bottom]"
+            className="object-cover object-[76%_bottom] scale-[1.20] origin-[82%_100%]"
           />
         </div>
 
