@@ -18,6 +18,50 @@ type Project = {
 
 const PROJECTS: Project[] = [
   {
+    id: "kairos-consultancy-multipage",
+    title: "Kairos Consultancy Portal",
+    badge: "Multi-Page Consultancy",
+    description:
+      "A full multi-page study abroad consultancy platform covering destinations, test preparation, services, blogs, and student applications powered by a Django backend with HTML and Tailwind CSS.",
+    tech: ["Django", "HTML", "Tailwind CSS", "Multi-Page"],
+    image: "/kairos-consultancy-multipage.jpg",
+    link: "https://kairos-demo-consultancy.vercel.app/",
+    ctaLabel: "View Live",
+  },
+  {
+    id: "kairos-cafe",
+    title: "Kairos Cafe",
+    badge: "Multi-Page Cafe Site",
+    description:
+      "A lively multi-page cafe website featuring an illustrated hero, menu browsing, gallery, light/dark mode toggle, and table reservations powered by React, Tailwind CSS, and EmailJS.",
+    tech: ["React", "Tailwind CSS", "EmailJS", "Multi-Page"],
+    image: "/kairos-cafe.jpg",
+    link: "https://kairos-demo-cafe.vercel.app/",
+    ctaLabel: "View Live",
+  },
+  {
+    id: "kairos-travel",
+    title: "Kairos Travel Nepal",
+    badge: "Multi-Page Travel Site",
+    description:
+      "A multi-page Himalayan travel and trekking website showcasing Nepal tours, photo galleries, and custom trip planning built with Django, HTML, and Tailwind CSS.",
+    tech: ["Django", "HTML", "Tailwind CSS", "Multi-Page"],
+    image: "/kairos-travel.jpg",
+    link: "https://kairos-demo-travel.vercel.app/",
+    ctaLabel: "View Live",
+  },
+  {
+    id: "kairos-consultancy",
+    title: "Kairos Study Abroad",
+    badge: "Consultancy Landing Page",
+    description:
+      "A clean single-page study abroad consultancy website featuring an interactive 3D destination globe, route previews from Kathmandu, counseling booking with EmailJS, and a responsive React & Tailwind CSS frontend.",
+    tech: ["React", "Tailwind CSS", "EmailJS", "Frontend"],
+    image: "/kairos-consultancy.jpg",
+    link: "https://kairos-demo-consultancy-single-page.vercel.app/",
+    ctaLabel: "View Live",
+  },
+  {
     id: "pasa-fulltech",
     title: "PASA FullTech Ecommerce",
     badge: "Full-Stack Platform",
@@ -38,28 +82,6 @@ const PROJECTS: Project[] = [
     image: "/pasa-fitness.png",
     link: "https://pasa-fitness.vercel.app",
     ctaLabel: "View Live",
-  },
-  {
-    id: "benjamin-portfolio",
-    title: "Benjamin Shrestha Portfolio",
-    badge: "Client Website",
-    description:
-      "Custom portfolio designed and built for a video editor to showcase reels, creative projects, and client services with a clean responsive layout.",
-    tech: ["React", "JavaScript", "Bootstrap", "CSS"],
-    image: "/benjaminshrestha-portfolio.png",
-    link: "https://benjaminshrestha.com.np",
-    ctaLabel: "View Live",
-  },
-  {
-    id: "pasang-portfolio",
-    title: "Pasang Personal Website",
-    badge: "Design & Engineering",
-    description:
-      "Personal portfolio exploring editorial typography, calm Warm Cream & Soft Beige surfaces, mobile-first layouting, and smooth interactive motion.",
-    tech: ["React", "Tailwind CSS", "Framer Motion"],
-    image: "/pasa-portfolio.png",
-    link: "https://github.com/pasangt6721-cpu/Pasang-Portfolio",
-    ctaLabel: "View Source",
   },
 ];
 
@@ -307,6 +329,30 @@ export default function Projects() {
               />
             );
           })}
+        </div>
+
+        {/* Creative Kairos Affiliation Label */}
+        <div className="mt-8 flex justify-center">
+          <div className="inline-flex items-center gap-2.5 rounded-full border border-[#171717]/12 bg-[#E5DED0]/75 px-5 py-2.5 text-xs sm:text-sm text-[#524E47] shadow-[0_6px_18px_-8px_rgba(23,23,23,0.1)]">
+            <span
+              className="h-1.5 w-1.5 rounded-full bg-[#A58B61]"
+              aria-hidden="true"
+            />
+            <span>
+              I work at{" "}
+              <a
+                href="https://creativekairos.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-[#171717] underline underline-offset-4 decoration-[#A58B61] transition-colors hover:text-[#8C734B] inline-flex items-center gap-1"
+              >
+                <span>Creative Kairos</span>
+                <span aria-hidden="true" className="text-xs text-[#A58B61]">
+                  ↗
+                </span>
+              </a>
+            </span>
+          </div>
         </div>
       </div>
     </section>
