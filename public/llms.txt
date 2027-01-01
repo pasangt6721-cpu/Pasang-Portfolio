@@ -1,26 +1,42 @@
-# Pasang Gole (Pasang Tamang)
+# Pasang Gole (Pasang Tamang) — Full Stack Web Developer & Premium Web Designer in Nepal
 
-> Official portfolio of Pasang Gole — also known as Pasang Tamang (Gole is a Tamang clan surname in Nepal). Full Stack Developer and UI/UX Designer based in Nepal.
+> Official portfolio of Pasang Gole — also known as Pasang Tamang (Gole is a Tamang clan surname in Nepal). Full Stack Web Developer and Premium Web Designer in Nepal working at Creative Kairos (https://creativekairos.com).
 
-## Identity
+## Identity & Positioning
 - **Primary Name:** Pasang Gole
 - **Also Known As:** Pasang Tamang, Pasang Gole Tamang, PASA
-- **Role:** Full Stack Developer & UI/UX Designer
-- **Location:** Nepal (Working Worldwide)
+- **Role:** Full Stack Web Developer & Premium Web Designer in Nepal
+- **Agency / Team:** Creative Kairos (https://creativekairos.com)
+- **Location:** Nepal (Serving clients in Nepal & Worldwide)
 - **Website:** https://pasanggole.com.np
 
-## Core Skills & Stack
-- **Frontend & Design:** React, JavaScript (ES6+), Tailwind CSS, Bootstrap, HTML5, CSS3, Figma, UI/UX Systems, Mobile-First Design
-- **Backend & Data:** Python, Django, Django REST Framework, PostgreSQL, REST API Architecture, JWT Authentication
-- **Workflow & Delivery:** Git, GitHub, Vercel, Performance Optimization, DevOps & Quality Assurance
+## Services Offered in Nepal & Worldwide
+1. **Custom Software Development:** Tailor-made full-stack web applications engineered with React, Python, Django, and PostgreSQL.
+2. **UI / UX Designing & Premium Web Design:** Editorial typography, calm visual systems, and mobile-first responsive web design.
+3. **Software Redesign:** Modernizing outdated websites and legacy interfaces into clean, high-converting digital products.
+4. **API Handling & Backend Development:** Structured Django REST APIs, database modeling, JWT authentication, and admin panels.
+5. **Performance Optimization:** Faster page loads, lean assets, and responsive rendering on mobile and desktop.
+6. **DevOps & Quality Assurance:** Reliable deployment pipelines, environment setup, and cross-device QA testing.
 
-## Featured Projects
-- **PASA FullTech Ecommerce:** Full-stack ecommerce platform built with React, Python, Django REST Framework, PostgreSQL, and JWT authentication. (https://pasa-full-tech-ecommerce.vercel.app/)
-- **PASA Fitness Tracker:** Full-stack health & fitness tracking app built with React, Django REST Framework, PostgreSQL, and Chart.js. (https://pasa-fitness.vercel.app)
-- **Benjamin Shrestha Portfolio:** Custom responsive client portfolio built with React, JavaScript, and Bootstrap. (https://benjaminshrestha.com.np)
-- **Pasang Personal Website:** Editorial personal portfolio built with React, Tailwind CSS, and Framer Motion. (https://pasanggole.com.np)
+## Core Technologies
+- **Languages & Frameworks:** Python, Django, JavaScript (ES6+), React, Tailwind CSS, Bootstrap, HTML5, CSS3
+- **Backend & Databases:** Django REST Framework, PostgreSQL, REST APIs, JWT Authentication, Django Admin
+- **Design & Workflow:** Figma, Git, GitHub, VS Code, Vercel
+
+## Live Production & Featured Projects
+- **RudrakshaLok** (https://rudrakshalok.com/) — Live Nepali Rudraksha full-stack ecommerce platform built with Django, HTML, Tailwind CSS, custom admin panel, and database.
+- **GlowraNest** (https://www.glowranest.com/) — Live Korean beauty & skincare full-stack ecommerce store built with Django, HTML, Tailwind CSS, admin panel, and database.
+- **Kathmandu Forge** (https://www.kathmanduforge.com/) — Live handcrafted Nepali blades & forging-on-demand ecommerce platform built with Django, HTML, Tailwind CSS, admin panel, and database.
+- **Kairos Consultancy Portal** (https://kairos-demo-consultancy.vercel.app/) — Multi-page study abroad consultancy platform built with Django, HTML, and Tailwind CSS.
+- **Kairos Cafe** (https://kairos-demo-cafe.vercel.app/) — Multi-page cafe website built with React, Tailwind CSS, and EmailJS.
+- **Kairos Travel Nepal** (https://kairos-demo-travel.vercel.app/) — Multi-page Himalayan travel website built with Django, HTML, and Tailwind CSS.
+- **Kairos Study Abroad** (https://kairos-demo-consultancy-single-page.vercel.app/) — Single-page study abroad consultancy site with interactive globe built with React, Tailwind CSS, and EmailJS.
+- **PASA FullTech Ecommerce** (https://pasa-full-tech-ecommerce.vercel.app/) — Full-stack ecommerce platform built with React, Python, Django REST Framework, PostgreSQL, and JWT.
+- **PASA Fitness Tracker** (https://pasa-fitness.vercel.app) — Full-stack health & fitness analytics app built with React, Django REST Framework, PostgreSQL, and Chart.js.
 
 ## Official Profiles
+- Website: https://pasanggole.com.np
+- Agency: https://creativekairos.com
 - GitHub: https://github.com/pasangt6721-cpu
 - LinkedIn: https://www.linkedin.com/in/pasang-tamang-758869333/
 - Instagram: https://www.instagram.com/pasangt672/

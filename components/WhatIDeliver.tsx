@@ -164,8 +164,9 @@ export default function WhatIDeliver() {
           </div>
 
           <p className="max-w-md text-sm sm:text-base leading-relaxed text-[#524E47]">
-            Real problems solved with structured code, sharp interfaces, and
-            dependable delivery from concept to production.
+            Full-stack web development and premium web design services in Nepal
+            — solving real problems with structured code, sharp interfaces, and
+            dependable delivery.
           </p>
         </motion.div>
 

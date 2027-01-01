@@ -76,8 +76,9 @@ export default function Footer() {
             </a>
 
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-[#F3EFE6]/65">
-              Full Stack Developer &amp; UI/UX Designer based in Nepal —
-              building clean interfaces and dependable web applications.
+              Pasang Gole (Pasang Tamang) — Full Stack Web Developer &amp;
+              Premium Web Designer in Nepal building clean interfaces and
+              dependable web applications.
             </p>
 
             <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-[#F3EFE6]/12 bg-[#F3EFE6]/[0.04] px-3.5 py-1.5">

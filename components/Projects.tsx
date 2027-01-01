@@ -62,6 +62,39 @@ const PROJECTS: Project[] = [
     ctaLabel: "View Live",
   },
   {
+    id: "rudrakshalok",
+    title: "RudrakshaLok",
+    badge: "Full-Stack Ecommerce",
+    description:
+      "A live Nepali Rudraksha ecommerce platform featuring product search, currency switching, shopping cart, consultations, blogs, and a full Django admin panel connected to a live database.",
+    tech: ["Django", "HTML", "Tailwind CSS", "Admin Panel", "Database"],
+    image: "/rudrakshalok.jpg",
+    link: "https://rudrakshalok.com/",
+    ctaLabel: "View Live",
+  },
+  {
+    id: "glowranest",
+    title: "GlowraNest",
+    badge: "Full-Stack Ecommerce",
+    description:
+      "A live Korean beauty and skincare ecommerce store featuring product search, categorized catalog, wishlist, blog, direct WhatsApp & Messenger support, and a database-backed Django admin panel.",
+    tech: ["Django", "HTML", "Tailwind CSS", "Admin Panel", "Database"],
+    image: "/glowranest.jpg",
+    link: "https://www.glowranest.com/",
+    ctaLabel: "View Live",
+  },
+  {
+    id: "kathmandu-forge",
+    title: "Kathmandu Forge",
+    badge: "Full-Stack Ecommerce",
+    description:
+      "A handcrafted Nepali blades and forging-on-demand ecommerce platform featuring curated collections, custom blade requests, resources, blogs, wishlist, cart, and a database-connected Django admin panel.",
+    tech: ["Django", "HTML", "Tailwind CSS", "Admin Panel", "Database"],
+    image: "/kathmandu-forge.jpg",
+    link: "https://www.kathmanduforge.com/",
+    ctaLabel: "View Live",
+  },
+  {
     id: "pasa-fulltech",
     title: "PASA FullTech Ecommerce",
     badge: "Full-Stack Platform",

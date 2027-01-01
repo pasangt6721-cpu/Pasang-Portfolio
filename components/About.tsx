@@ -210,8 +210,8 @@ export default function About() {
                 I&apos;m{" "}
                 <span className="font-medium text-[#171717]">Pasang Gole</span>{" "}
                 <span className="text-[#524E47]">(Pasang Tamang)</span>, a
-                full-stack developer and UI/UX designer from Nepal. I enjoy
-                crafting interfaces that feel calm and intuitive while
+                full-stack web developer and premium web designer in Nepal. I
+                enjoy crafting interfaces that feel calm and intuitive while
                 engineering the backend systems that make them fast and
                 reliable.
               </p>
